@@ -1,0 +1,159 @@
+  .container {
+    background: linear-gradient(to right, var(--color-secondary), var(--color-secondary--hover));
+    height: 500px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    @media screen and (max-width: 1024px) {
+      height: auto;
+      padding: var(--spacing-7) 0;
+    }
+
+    .arrowDown {
+      width: 37px;
+      height: 37px;
+      position: absolute;
+      bottom: -20px;
+      left: 49%;
+      z-index: 3;
+      background-color: var(--color-background);
+      color: var(--color-brand);
+      border-radius: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: bounce 2s infinite;
+
+      .iconArrow {
+        color: var(--color-brand) !important;
+      }
+
+      @media screen and (max-width: 1024px) {
+        display: none;
+      }
+    }
+
+    .pop {
+      position: absolute;
+      top: 0;
+      left: 0;
+
+      @media screen and (max-width: 1024px) {
+        display: none;
+      }
+    }
+
+    .o {
+      position: absolute;
+      top: -90px;
+      left: 55%;
+
+      @media screen and (max-width: 1024px) {
+        display: none;
+      }
+
+      @media screen and (max-width: 1920px) {
+        left: 50%;
+      }
+
+      @media screen and (max-width: 1450px) {
+        left: 45%;
+      }
+      
+      @media screen and (max-width: 1300px) {
+        left: 40%;
+      }
+    }
+
+    .p {
+      position: absolute;
+      bottom: -200px;
+      left: 81%;
+
+      @media screen and (max-width: 1024px) {
+        display: none;
+      }
+
+      @media screen and (max-width: 1920px) {
+        left: 76%;
+      }
+
+      @media screen and (max-width: 1450px) {
+        left: 70%;
+      }
+    }
+
+    .content {
+      width: 100%;
+      max-width: 1320px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 1;
+
+      @media screen and (max-width: 1024px) {
+        max-width: none;
+      }
+
+      h1 {
+        color: var(--color-background);
+        font-weight: 400;
+        font-size: 48px;
+        line-height: 56px;
+        margin-bottom: 48px;
+      }
+
+      .contentCards {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+
+        @media screen and (max-width: 1024px) {
+          flex-direction: column;
+          align-items: center;
+          
+        }
+
+        .card {
+          width: calc(100% / 5 - 24px);
+          max-width: 300px;
+          height: 200px;
+          background-color: var(--color-background);
+          border-radius: 8px;
+          padding: 16px;
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+
+          @media screen and (max-width: 1024px) {
+            width: 100%;
+          }
+
+          .icon {
+            margin-bottom: 16px;
+          }
+
+          .text {
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: 0%;
+            text-align: center;
+
+            strong {
+              font-weight: 700;
+            }
+          }
+        }
+      }
+    }
+  }

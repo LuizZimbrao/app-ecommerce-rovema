@@ -1,0 +1,15 @@
+name: Deploy PRD to AWS S3
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  deploy:
+    uses: ademicon/actions-reusable-workflows/.github/workflows/build-and-deploy-nextjs-to-s3.yaml@main
+    with:
+      environment_name: production
+      build_command: pnpm build:prd
+      s3_bucket: ademicon-production-consorcio-rovemabank-origin
+      cloudfront_distribution_id: E2O7EVNZB5HVH2
+    secrets: inherit

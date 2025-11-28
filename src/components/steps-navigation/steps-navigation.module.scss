@@ -1,0 +1,49 @@
+.stepsNavigation {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    position: relative;
+    line-height: 3.333rem;
+    letter-spacing: 0.05em;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    color: rgba(0, 0, 0, 0.5);
+    border: 0.25px solid #f7f7f7;
+    cursor: default;
+    &.active, &.completed {
+        background-color: #2CABFF;
+        color: #fff !important;
+        font-weight: 500;
+        border: none !important;
+        cursor: pointer;
+    }
+    &.disabled {
+        cursor: default;
+    }
+    &.completed {
+        color: rgba(0, 0, 0, 0.5) !important;
+    }
+}
+
+.stepIcon {
+    margin: 0 4px;
+    vertical-align: middle;
+}
+
+.stepItem {
+    font-size: 0.778em;
+    padding: 2px;
+}
+
+@media screen and (max-width: 720px){
+    .stepDescription {
+        display: none;
+    }
+}

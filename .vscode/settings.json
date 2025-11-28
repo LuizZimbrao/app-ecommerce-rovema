@@ -1,0 +1,23 @@
+{
+  "parameterHints.hintingType": "variableOnly",
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "javascript.preferences.quoteStyle": "single",
+  "typescript.preferences.quoteStyle": "single",
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit"
+  },
+  "cSpell.words": [
+    "ademicon",
+    "cicd",
+    "commontools",
+    "doks",
+    "dompurify",
+    "Externo",
+    "hookform",
+    "hubspotutk",
+    "hutk",
+    "NEWCON",
+    "nextjs",
+    "unoptimized"
+  ]
+}

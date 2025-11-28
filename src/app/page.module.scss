@@ -1,0 +1,44 @@
+.root {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+
+
+.main {
+  position: unset;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  padding-bottom: var(--spacing-7);
+
+ overflow-x: hidden !important;
+
+}
+
+.lgpd {
+  padding: var(--spacing-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.faq {
+  padding: var(--spacing-7);
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-5);
+  border-bottom: solid 2px var(--color-foreground);
+  padding-bottom: 30rem;
+  z-index: 0;
+
+  @media screen and (max-width: 1024px) {
+    padding: var(--spacing-1);
+    padding-bottom: 20rem;
+  }
+}

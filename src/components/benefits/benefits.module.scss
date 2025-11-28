@@ -1,0 +1,387 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-4);
+  padding: 80px 0;
+  background: linear-gradient(to left, var(--color-secondary), var(--color-secondary--hover));
+
+  @media screen and (min-width: 1920px) {
+    max-width: 1920px;
+  }
+
+  .content {
+    width: 1300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    @media screen and (max-width: 1024px) {
+      width: 100%;
+      padding: 0 10px;
+      
+    }
+
+    h1 {
+      font-weight: 400;
+      font-size: 32px;
+      line-height:48px;
+      letter-spacing: 0;
+      text-align: center;
+      color: var(--color-background);
+
+      b {
+        font-weight: 700;
+        color: var(--color-primary);
+      }
+    }
+
+    .subtitle {
+      max-width: 696px;
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 28px;
+      letter-spacing: 0;
+      text-align: center;
+      color: var(--color-background);
+      margin: 32px 0 64px 0;
+    }
+
+    .contentSteps {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-height: 490px;
+      overflow: auto;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      z-index: 1;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      @media screen and (max-width: 1024px) {
+        max-width: none;
+        overflow: inherit;
+      }
+
+
+
+      .step {
+        width: 420px;
+        min-height: 220px;
+        background-color: var(--color-background);
+        display: flex;
+        margin-bottom: 20px;
+        border-radius: 20px;
+        padding: 30px 0;
+        font-size: 0.6rem !important;
+        
+        @media screen and (min-width: 1024px) {
+          width: 100%;
+          max-width: 420px;
+        }
+
+        @media screen and (min-width: 1280px) {
+          width: 100%;
+          max-width: 420px;
+          margin-left: 280px;
+        }
+
+        @media screen and (max-width: 1024px) {
+          width: 100%;
+          max-width: 340px;
+        }
+
+        .number {
+          font-family: Axiforma-Bold, sans-serif;
+          font-weight: 900;
+          color: var(--color-primary);
+          padding: 0 var(--spacing-4);
+          font-size: 4rem;
+
+          @media screen and (max-width: 1024px) {
+            padding: 0 0 0 24px;
+          }
+        }
+
+        .description {
+          display: flex;
+          flex-direction: column;
+          text-align: left;
+          justify-content: center;
+
+          b {
+            font-weight: 400;
+            font-size: 24px;
+            line-height: 40px;
+            letter-spacing: 0;
+            margin-bottom: 20px;
+           
+            @media screen and (max-width: 1024px) {
+              font-size: 20px;
+              padding: 0 16px;
+            }
+          }
+
+          p {
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 28px;
+            letter-spacing: 0;
+            padding: 0 4px;
+
+            @media screen and (max-width: 1024px) {
+              font-size: 14px;
+              padding: 0 16px;
+            }
+          }
+        }
+      }
+
+      .linkButton {
+        min-height: 47px;
+        color: var(--color-background) !important;
+        background-color: var(--color-primary) !important;
+        font-weight: bolder;
+        font-size: 1rem;
+        //text-transform: uppercase;
+        max-width: 90%;
+        cursor: pointer;
+        margin-top: var(--spacing-2);
+        margin-bottom: var(--spacing-5);
+
+        @media screen and (max-width: 1024px) {
+          width: 100%;
+          max-width: 90%;
+        }
+
+      }
+    }
+
+    .indication {
+      display: flex !important;
+      justify-content: center;
+      margin-top: 16px;
+      gap: 12px;
+
+      button {
+        background-color: var(--color-primary);
+        border: 1px solid var(--color-primary);
+        color: var(--color-background);
+        border-radius: 50%;
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.2s ease;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+      }
+
+      @media screen and (max-width: 1024px) {
+        button {
+          display: none;
+        }
+      }
+    }
+
+    .button {
+      font-weight: bold;
+      text-transform: uppercase;
+      padding: 10px 35px;
+    }
+
+    :global(.ant-carousel) {
+      width: 100% !important;
+    }
+
+    :global(.slick-slider) {
+      padding-bottom: var(--spacing-5);
+    }
+
+    :global(.slick-track) {
+      display: flex !important;
+      gap: var(--spacing-2);
+      margin: 0 auto;
+    }
+
+    :global(.slick-dots) {
+      top: unset !important;
+      bottom: 0 !important;
+      left: 50% !important;
+      transform: translate(-50%, 0%) !important;
+      width: max-content !important;
+
+      li {
+        width: unset !important;
+        height: unset !important;
+        list-style: none !important;
+      }
+
+      li button {
+        width: .25rem !important;
+        height: .25rem !important;
+        border-radius: 50% !important;
+        background: var(--color-neutral-200) !important;
+        transition: 1s !important;
+        opacity: 1 !important;
+
+        &::after {
+          display: none !important;
+        }
+      }
+
+      :global(.slick-active) button {
+        width: 1.5rem !important;
+        border-radius: .2rem !important;
+        background-color: var(--color-foreground) !important;
+        transition: 1s !important;
+      }
+    }
+
+    :global(.slick-arrow) {
+      opacity: 1 !important;
+      color: var(--color-brand) !important;
+      top: unset !important;
+      bottom: 0 !important;
+      transform: translateY(50%) !important;
+
+      &:global(.slick-disabled) {
+        display: none !important;
+      }
+
+      &::after {
+        border-inline-width: 3px 0 !important;
+        border-block-width: 3px 0 !important;
+      }
+    }
+  }
+
+}
+
+.benefits {
+  display: flex;
+  gap: var(--spacing-4);
+  justify-content: center;
+  width: 100%;
+
+  .rovemabank {
+    position: absolute !important;
+    left: -100px !important;
+  }
+
+  @media screen and (max-width: 1024px) {
+    justify-content: flex-start;
+  }
+}
+
+.icon {
+  color: var(--color-primary);
+}
+
+.item {
+  width: 100%;
+  height: 100%;
+  min-width: 250px;
+  min-height: 282px;
+  border-radius: 10px;
+  border: 3px solid var(--color-foreground);
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-4);
+  cursor: pointer;
+  transition: all 300ms;
+
+  span {
+    width: 80%;
+    color: var(--color-foreground);
+  }
+
+  p {
+    width: 80%;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+
+  .customIcon {
+    color: var(--color-primary);
+    width: 75px;
+    height: 75px;
+  }
+
+  .label {
+    font-size: 20px;
+  }
+
+  &:hover {
+    background-color: var(--color-brand);
+    border-color: var(--color-primary);
+
+    .image {
+      background-color: transparent;
+    }
+
+    .label {
+      color: var(--color-background);
+    }
+
+    .customIcon {
+      color: var(--color-background);
+    }
+
+    .icon {
+      color: var(--color-background);
+    }
+  }
+}
+
+.rovemabank {
+  position: absolute;
+  left: -100px;
+  z-index: 0;
+
+  @media screen and (min-width: 1920px) {
+    max-width: 1920px;
+  }
+
+  @media screen and (min-width: 1280px) {
+    max-width: 1280px;
+  }
+
+  @media screen and (max-width: 1024px) {
+    width: 100%;
+    position: relative;
+    left: 0;
+    margin-top: 600px;
+  }
+}
+
+.ratinho {
+  right: -80px;
+  position: absolute;
+
+  @media screen and (max-width: 1024px) {
+    width: 100%;
+    height: auto;
+    position: relative;
+    right: auto;
+
+  }
+
+  @media screen and (min-width: 1280px) {
+
+    right: -100px;
+  }
+}

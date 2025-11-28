@@ -1,0 +1,16 @@
+name: Deploy HML to AWS S3
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["release**"]
+
+jobs:
+  deploy:
+    uses: ademicon/actions-reusable-workflows/.github/workflows/build-and-deploy-nextjs-to-s3.yaml@main
+    with:
+      environment_name: homolog
+      build_command: pnpm build:hml
+      s3_bucket: ademicon-homolog-consorcio-rovemabank-origin
+      cloudfront_distribution_id: E33BAYIY5HN2H8
+    secrets: inherit
